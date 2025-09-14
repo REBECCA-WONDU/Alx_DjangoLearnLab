@@ -26,3 +26,14 @@ Thumbs.db
 .env
 .env.local
 .env.production
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore database files
+db.sqlite3
+
+# Ignore virtual environment folders
+venv/
+env/
